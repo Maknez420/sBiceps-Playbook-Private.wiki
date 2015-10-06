@@ -1,0 +1,1 @@
+[Taktikker mm.](https://www.dropbox.com/sh/c9ochaqemhvhi9r/AAAIE-4_UjIhE4cQ87_Gk-Gga?dl=0)
